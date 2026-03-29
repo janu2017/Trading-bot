@@ -1,0 +1,42 @@
+2026-03-29 12:59:12,624 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-29 12:59:14,563 - INFO - Order response: {}
+2026-03-29 13:05:16,141 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-29 13:05:18,495 - INFO - Order response: {}
+2026-03-29 13:05:36,226 - INFO - Placing order: BTCUSDT SELL LIMIT 0.001 60000.0
+2026-03-29 13:05:38,257 - INFO - Order response: {}
+2026-03-29 13:07:59,878 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-29 13:08:02,945 - INFO - Order response: {}
+2026-03-29 13:08:12,670 - INFO - Placing order: BTCUSDT SELL LIMIT 0.001 60000.0
+2026-03-29 13:08:14,930 - INFO - Order response: {}
+2026-03-29 13:10:45,806 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-29 13:10:48,302 - INFO - Order response: {}
+2026-03-29 13:34:25,329 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-29 13:34:28,181 - INFO - Order response: {}
+2026-03-29 14:14:26,571 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-29 14:14:29,116 - INFO - Order response: {}
+2026-03-29 14:19:44,199 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-29 14:19:45,402 - ERROR - Order failed: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-03-29 15:16:52,517 - INFO - Placing order: BTCUSDT BUY MARKET 0.002 None
+2026-03-29 15:16:52,517 - INFO - Request URL: https://demo-fapi.binance.com/fapi/v1/order
+2026-03-29 15:16:52,517 - INFO - Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1774777612517, 'signature': '1ef40194ac1068a94e7766985287005b5a642da403b7895cd65cd80b845e6fac'}
+2026-03-29 15:16:54,210 - INFO - Initial response: {'orderId': 13006262994, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'XTW7zFhHoXnVP4BbsBU8V0', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774777614310}
+2026-03-29 15:16:57,107 - INFO - Fetched order status: {'orderId': 13006262994, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'XTW7zFhHoXnVP4BbsBU8V0', 'price': '0.00', 'avgPrice': '66556.40000', 'origQty': '0.002', 'executedQty': '0.002', 'cumQuote': '133.11280', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1774777614310, 'updateTime': 1774777614310}
+2026-03-29 15:16:57,107 - INFO - Updated order: {'orderId': 13006262994, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'XTW7zFhHoXnVP4BbsBU8V0', 'price': '0.00', 'avgPrice': '66556.40000', 'origQty': '0.002', 'executedQty': '0.002', 'cumQuote': '133.11280', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1774777614310, 'updateTime': 1774777614310}
+2026-03-29 15:17:15,617 - INFO - Placing order: BTCUSDT BUY LIMIT 0.002 60000.0
+2026-03-29 15:17:15,617 - INFO - Request URL: https://demo-fapi.binance.com/fapi/v1/order
+2026-03-29 15:17:15,617 - INFO - Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.002, 'timestamp': 1774777635617, 'price': 60000.0, 'timeInForce': 'GTC', 'signature': '074d9bbcbb20039019d2e7184b5d645e777f383adbbbbe92379cce19908e0c25'}
+2026-03-29 15:17:16,665 - INFO - Initial response: {'orderId': 13006269364, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '8YmWR22zo5kNwSJgonJVG5', 'price': '60000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774777636830}
+2026-03-29 15:17:19,725 - INFO - Fetched order status: {'orderId': 13006269364, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '8YmWR22zo5kNwSJgonJVG5', 'price': '60000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1774777636830, 'updateTime': 1774777636830}
+2026-03-29 15:17:19,741 - INFO - Updated order: {'orderId': 13006269364, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '8YmWR22zo5kNwSJgonJVG5', 'price': '60000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1774777636830, 'updateTime': 1774777636830}
